@@ -7,5 +7,3 @@
   <img width="98%" src="https://github-langs-card.vercel.app/api/languages?username=Nitinx12&limit=10" alt="Top Languages" />
 </p> -->
 
-
-pofnjpfw iofwqjdfiowq
